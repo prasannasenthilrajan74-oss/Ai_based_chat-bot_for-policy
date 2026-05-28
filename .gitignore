@@ -1,0 +1,17 @@
+# .gitignore
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# PDF files (never commit to source control)
+pdfs/
+
+# Docker volumes
+*.log
